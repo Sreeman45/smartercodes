@@ -1,0 +1,16 @@
+[project]
+name = "smartercodes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.13.5",
+    "fastapi>=0.117.1",
+    "nltk>=3.9.1",
+    "pinecone>=7.3.0",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.1.1",
+    "torch>=2.8.0",
+    "uvicorn>=0.37.0",
+]
